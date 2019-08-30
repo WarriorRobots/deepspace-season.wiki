@@ -16,6 +16,19 @@ Trigger | Elevator home
 
 Button | Action
 --- | ---
+Move Joystick | Move right wheels (in tank)
+Move Joystick | Move robot forward/back (in arcade)
+Trigger | Turn lock
+2 (side button) | arcade mode
+3 | Ball pickup down
+4 | Camera
+5 | Climb angle
+6 | Deploy Climb Hab 3
+
+### XBox Controller
+
+Button | Action
+--- | ---
 Left Trigger | Ball pickup in
 Right Trigger | Disk Pickup in
 Left Bumper | Ball pickup out
@@ -29,16 +42,3 @@ A | Elevator level 1
 B | Elevator level 2
 X | Elevator Cargo level
 Y | Elevator level 3
-
-### XBox Controller
-
-Button | Action
---- | ---
-Move Joystick | Move right wheels (in tank)
-Move Joystick | Move robot forward/back (in arcade)
-Trigger | Turn lock
-2 (side button) | arcade mode
-3 | Ball pickup down
-4 | Camera
-5 | Climb angle
-6 | Deploy Climb Hab 3
