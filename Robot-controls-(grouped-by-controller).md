@@ -2,7 +2,7 @@
 
 Button | Action
 --- | ---
-Move Joystick | Move left wheels (in Tank drive)
+Move Joystick | Move left wheels (in tank drive)
 Trigger | Elevator home
 3 | Close Hatch
 4 | Launch Hatch
@@ -16,13 +16,13 @@ Trigger | Elevator home
 
 Button | Action
 --- | ---
-Move Joystick | Move right wheels (in tank)
-Move Joystick | Move robot forward/back (in arcade)
-Trigger | Turn lock
+Move Joystick | Move right wheels (in tank drive)
+Move Joystick | Move robot forward/back/rotate (in arcade drive)
+Trigger | Auto-drive Camera
 2 (side button) | arcade mode
 3 | Ball pickup down
-4 | Camera
-5 | Climb angle
+4 | Manual Camera
+5 | Ball pickup to climb angle
 6 | Deploy Climb Hab 3
 
 ### XBox Controller
@@ -33,11 +33,11 @@ Left Trigger | Ball pickup in
 Right Trigger | Disk Pickup in
 Left Bumper | Ball pickup out
 Select (center button left) | Ball Pickup up
-Start (center button right) | Elevator "+2 inches"
+Start (center button right) | Elevator Climb Height
 Left D-pad | Disk Release
 Right D-pad | Disk Lock
-Right Joy up | Disk pickup Down
-Right Joy down | Disk pickup Up
+Right Joy up | Disk Pickup Down
+Right Joy down | Disk Pickup Up
 A | Elevator level 1
 B | Elevator level 2
 X | Elevator Cargo level
